@@ -12,6 +12,10 @@ officially Win7-capable release — this is the "what if 3.6 still supported it"
 port.
 
 * Patch: [`patches/0001-Restore-Windows-7-8-support-Win7-port-of-Cygwin-3.6.patch`](patches/0001-Restore-Windows-7-8-support-Win7-port-of-Cygwin-3.6.patch)
+
+Prebuilt artefacts of the verified build (DLL, unstripped DLL, an overlay tarball
+and the complete patched source tree) are attached to
+[release `v3.6.12-win7`](https://github.com/revesis/cygwin-win7/releases/tag/v3.6.12-win7).
 * Build instructions + pitfalls: [`docs/BUILD.md`](docs/BUILD.md)
 * Verification (import-table audit + runtime tests): [`docs/VERIFICATION.md`](docs/VERIFICATION.md)
 
