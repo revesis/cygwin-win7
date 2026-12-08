@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-License-Identifier: LGPL-3.0-or-later
 # Build the patched Cygwin inside an existing Cygwin installation.
 # Adjust the three paths below; run it from a Cygwin shell:
 #

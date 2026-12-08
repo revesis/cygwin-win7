@@ -61,6 +61,14 @@ console: tty → /dev/cons0, mintty.exe starts            ok
 gcc 13.2.1 compile/link/run, /proc, ps, symlinks, stat  ok
 ```
 
+## License
+
+LGPL-3.0-or-later (GPL-3.0-or-later for the hunks that touch `winsup/utils` and
+`winsup/cygserver`), following the licensing of the patched Cygwin sources itself
+— see [`LICENSE-NOTES.md`](LICENSE-NOTES.md). Texts: [`LICENSE`](LICENSE)
+(LGPLv3, identical to upstream `winsup/COPYING.LIB`) and
+[`LICENSE.GPL`](LICENSE.GPL) (GPLv3, upstream `winsup/COPYING`).
+
 ## Status / limitations
 
 * Not a full regression: Cygwin's own testsuite, cygserver, sshd and third

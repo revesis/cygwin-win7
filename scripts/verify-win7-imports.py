@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LGPL-3.0-or-later
 """Audit the import table of a PE binary against the DLLs of the running system.
 
 Cygwin 3.6 statically imports a few functions that only exist on Windows 8/8.1+
