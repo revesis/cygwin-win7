@@ -1,6 +1,6 @@
-From c49a9a6d36285ea1e9026ae92e63de4103df117b Mon Sep 17 00:00:00 2001
-From: mch <3295857181@qq.com>
-Date: Tue, 8 Dec 2026 21:10:15 +0900
+From 4bc4c56380de14ed9c2cf1b49995e60e194afa7e Mon Sep 17 00:00:00 2001
+From: mch <56965728+revesis@users.noreply.github.com>
+Date: Tue, 8 Dec 2026 21:12:38 +0900
 Subject: [PATCH] Restore Windows 7/8 support (Win7 port of Cygwin 3.6)
 
 Cygwin 3.5 dropped support for Windows 7 and Windows 8 by removing the
